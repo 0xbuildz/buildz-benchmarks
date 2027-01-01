@@ -1,2 +1,6 @@
 # buildz-benchmarks
-Hands-on benchmarks of AI tools, agents and skills for builders.
+实测 builder 工作流里的 AI 工具、agent 和 skill，公开任务、耗时、成本和结论。
+固定任务：做一个小工具 / 修一个 bug / 工作记录写成帖子 / 调研一个选题 / 写一篇长文。
+评分卡：任务、耗时、成本、结果质量、适合谁、不适合谁、一句话结论。
+数据陆续更新中。X: @0xbuildz
+
